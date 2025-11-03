@@ -1,0 +1,50 @@
+{
+  "name": "hero-rush-towers-last-stand",
+  "version": "0.1.0",
+  "description": "A reverse tower defense game where you control the heroes attacking the towers",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "test:watch": "vitest --watch",
+    "lint": "eslint src --ext .js",
+    "lint:fix": "eslint src --ext .js --fix",
+    "format": "prettier --write \"src/**/*.js\" \"tests/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.js\"",
+    "clean": "rm -rf dist node_modules/.vite",
+    "clean:all": "rm -rf dist node_modules",
+    "check": "npm run lint && npm run format:check && npm run test",
+    "prebuild": "echo 'Skipping prebuild checks - run npm run validate for full validation'",
+    "postbuild": "node -e \"console.log('Build size:', require('child_process').execSync('du -sh dist').toString().trim())\"",
+    "validate": "npm run lint && npm run format:check && npm run test:coverage && npm run build",
+    "serve": "npm run preview",
+    "deploy:preview": "vercel",
+    "deploy:production": "vercel --prod"
+  },
+  "keywords": [
+    "game",
+    "tower-defense",
+    "reverse-tower-defense",
+    "canvas",
+    "javascript"
+  ],
+  "author": "Hero Rush Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^1.0.4",
+    "@vitest/ui": "^1.0.4",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.1",
+    "terser": "^5.44.0",
+    "vite": "^5.0.8",
+    "vitest": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "towers": {
+    "arrow": {
+      "name": "Arrow Tower",
+      "description": "Balanced defensive tower",
+      "health": 2000,
+      "damage": 40,
+      "attackSpeed": 1.0,
+      "range": 300,
+      "targeting": "closest"
+    },
+    "cannon": {
+      "name": "Cannon Tower",
+      "description": "Area damage tower that punishes clustering",
+      "health": 2500,
+      "damage": 80,
+      "attackSpeed": 0.5,
+      "range": 250,
+      "targeting": "closest",
+      "special": {
+        "aoe": true,
+        "splashRadius": 80
+      }
+    },
+    "frost": {
+      "name": "Frost Tower",
+      "description": "Slows enemies, making them vulnerable",
+      "health": 1500,
+      "damage": 20,
+      "attackSpeed": 2.0,
+      "range": 350,
+      "targeting": "fastest",
+      "special": {
+        "slow": true,
+        "slowPercent": 50,
+        "slowDuration": 2.0
+      }
+    },
+    "sniper": {
+      "name": "Sniper Tower",
+      "description": "High single-target damage to eliminate tanks",
+      "health": 1800,
+      "damage": 150,
+      "attackSpeed": 0.33,
+      "range": 400,
+      "targeting": "highest_hp"
+    }
+  }
+}

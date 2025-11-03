@@ -1,0 +1,91 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "The Awakening",
+      "description": "Your first stand against the defenders",
+      "budget": 1000,
+      "spawnPoint": { "x": 50, "y": 300 },
+      "towers": [
+        {
+          "type": "arrow",
+          "position": { "x": 700, "y": 300 },
+          "health": 2000
+        }
+      ],
+      "obstacles": [],
+      "map": {
+        "width": 800,
+        "height": 600,
+        "background": "grassland"
+      },
+      "objectives": {
+        "primary": "Destroy the tower",
+        "secondary": "Complete under 800 gold"
+      },
+      "par": {
+        "goldRemaining": 300,
+        "timeSeconds": 60,
+        "heroesLost": 5
+      }
+    },
+    {
+      "id": 2,
+      "name": "Strength in Numbers",
+      "description": "Learn to combine different hero types",
+      "budget": 1000,
+      "spawnPoint": { "x": 50, "y": 300 },
+      "towers": [
+        {
+          "type": "arrow",
+          "position": { "x": 700, "y": 300 },
+          "health": 2000
+        }
+      ],
+      "obstacles": [],
+      "map": {
+        "width": 800,
+        "height": 600,
+        "background": "grassland"
+      },
+      "objectives": {
+        "primary": "Destroy the tower",
+        "secondary": "Use at least 2 different hero types"
+      },
+      "par": {
+        "goldRemaining": 200,
+        "timeSeconds": 60,
+        "heroesLost": 8
+      }
+    },
+    {
+      "id": 3,
+      "name": "Sustain the Push",
+      "description": "Healers can keep your heroes alive",
+      "budget": 1200,
+      "spawnPoint": { "x": 50, "y": 300 },
+      "towers": [
+        {
+          "type": "arrow",
+          "position": { "x": 700, "y": 300 },
+          "health": 3000
+        }
+      ],
+      "obstacles": [],
+      "map": {
+        "width": 800,
+        "height": 600,
+        "background": "grassland"
+      },
+      "objectives": {
+        "primary": "Destroy the tower",
+        "secondary": "Use at least one Cleric"
+      },
+      "par": {
+        "goldRemaining": 200,
+        "timeSeconds": 90,
+        "heroesLost": 10
+      }
+    }
+  ]
+}

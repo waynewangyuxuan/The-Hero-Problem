@@ -1,0 +1,43 @@
+{
+  "heroes": {
+    "knight": {
+      "name": "Knight",
+      "description": "Heavily armored tank that absorbs damage",
+      "health": 500,
+      "speed": 50,
+      "damage": 20,
+      "cost": 150,
+      "range": 30,
+      "attackSpeed": 1.0,
+      "armor": 30,
+      "spawnCooldown": 2.0
+    },
+    "rogue": {
+      "name": "Rogue",
+      "description": "Fast and cheap, ideal for swarming",
+      "health": 100,
+      "speed": 150,
+      "damage": 15,
+      "cost": 50,
+      "range": 30,
+      "attackSpeed": 1.5,
+      "armor": 0,
+      "dodgeChance": 20,
+      "spawnCooldown": 0.5
+    },
+    "cleric": {
+      "name": "Cleric",
+      "description": "Heals nearby allies to sustain pushes",
+      "health": 200,
+      "speed": 80,
+      "damage": 5,
+      "cost": 200,
+      "range": 30,
+      "attackSpeed": 0.5,
+      "armor": 0,
+      "healRate": 50,
+      "healRadius": 100,
+      "spawnCooldown": 3.0
+    }
+  }
+}

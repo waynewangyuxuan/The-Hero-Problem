@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run dev:*)",
+      "Bash(/Users/waynewang/The-Hero-Problem/.gitignore)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
